@@ -14,7 +14,9 @@ I'm an aspiring Software Engineer focused on mobile application development usin
 
 ## 🛠️ Tech Stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,androidstudio](https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,androidstudio)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,androidstudio" />
+</p>
 
 ---
 
@@ -27,10 +29,20 @@ I'm an aspiring Software Engineer focused on mobile application development usin
 
 ## 📊 GitHub Stats
 
-\<p align="left">   \<img src="[https://github-readme-stats.vercel.app/api?username=3laa-Elda7&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=3laa-Elda7\&show_icons=true\&theme=transparent\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=3laa-Elda7&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=3laa-Elda7\&layout=compact\&theme=transparent\&hide_border=true)" height="165" /> \</p>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=3laa-Elda7&show_icons=true&theme=transparent&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3laa-Elda7&layout=compact&theme=transparent&hide_border=true" height="165" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/3laa-Elda7](https://github.com/3laa-Elda7)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=flat\&logo=github)" />   \</a>   \<a href="https://www.linkedin.com/in/alaa-eldah-bb2599247/">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)" />   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/3laa-Elda7">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/alaa-eldah-bb2599247/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
+  </a>
+</p>
