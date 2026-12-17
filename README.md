@@ -31,7 +31,7 @@ I'm an aspiring Software Engineer focused on mobile application development usin
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=3laa-Elda7&show_icons=true&theme=transparent&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3laa-Elda7&layout=compact&theme=transparent&hide_border=true" height="165" />
+  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=3laa-Elda7&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=3laa-Elda7&layout=compact&theme=transparent&hide_border=true&cache_seconds=1)" height="165" />
 </p>
 
 ---
