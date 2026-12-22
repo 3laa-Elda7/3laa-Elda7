@@ -23,7 +23,7 @@ I'm an aspiring Software Engineer focused on mobile application development usin
 ## 🚀 Featured Projects
 
 - **Gomma** — E-commerce platform built with Flutter and Firebase.
-- **RecipeRadar** — Recipe discovery application built with Flutter.
+- **MyRecipe** — Recipe discovery application built with Flutter.
 
 ---
 
