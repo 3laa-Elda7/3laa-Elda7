@@ -1,14 +1,23 @@
 # 👋 Hi, I'm Alaa Eldah
 
-### Aspiring Software Engineer | Flutter & Mobile Development
+### Flutter Developer | Mobile Application Development
 
-I'm an aspiring Software Engineer focused on mobile application development using Flutter. I enjoy turning ideas into functional applications and learning how to build reliable, maintainable software.
+I build cross-platform applications with Flutter, focusing on creating clean user interfaces, practical features, and reliable application experiences.
 
-- 🚀 Currently developing my skills in Software Engineering and Flutter.
-- 📱 Focused on building cross-platform mobile applications.
-- 🛠️ Learning through hands-on projects and real-world challenges.
-- 🌱 Exploring clean architecture, state management, and backend integration.
-- 🤝 Open to Flutter internships and collaboration opportunities.
+I'm continuously improving my software engineering skills through hands-on projects and real-world development challenges.
+
+---
+
+## 📌 Developer Dashboard
+
+| Area | Details |
+|---|---|
+| **Primary Focus** | Flutter & Dart |
+| **Backend** | Firebase & REST APIs |
+| **App Development** | Cross-platform Mobile Applications |
+| **Currently Building** | Flutter applications and API integrations |
+| **Learning** | Software Architecture, State Management & Clean Code |
+| **Open To** | Flutter Internships & Collaboration |
 
 ---
 
@@ -22,26 +31,62 @@ I'm an aspiring Software Engineer focused on mobile application development usin
 
 ## 🚀 Featured Projects
 
-- **Gomma** — E-commerce platform built with Flutter and Firebase.
-- **MyRecipe** — Recipe discovery application built with Flutter.
+### 🛍️ Gomma — E-commerce Platform
+
+A fashion e-commerce ecosystem built with Flutter and Firebase, consisting of a customer-facing online store and a separate admin dashboard.
+
+**Main Components:**
+- **Gomma Web:** Customer-facing e-commerce platform.
+- **Gomma Admin:** Product, order, customer, and store management dashboard.
+
+**Technologies:** Flutter · Firebase · Cloudinary
 
 ---
 
-## 📊 GitHub Stats
+### 🍳 My Recipe — Recipe Discovery App
+
+A Flutter application that helps users discover recipes, explore categories, search for meals, and save their favourite recipes.
+
+**Key Features:**
+- Recipe search and category filtering.
+- API integration with TheMealDB.
+- Favourite recipes.
+- Recommended recipes.
+- Recipe details and ingredient checklists.
+
+**Technologies:** Flutter · Dart · REST API · TheMealDB
+
+---
+
+## 🎯 Current Focus
+
+- Improving Flutter development skills.
+- Building applications with real backend integrations.
+- Understanding application architecture and state management.
+- Writing cleaner, more maintainable code.
+- Developing practical projects and expanding my portfolio.
+
+---
+
+## 📊 GitHub Activity
+
+Explore my public repositories and development activity through my GitHub profile.
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=3laa-Elda7&show_icons=true&theme=transparent&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3laa-Elda7&layout=compact&theme=transparent&hide_border=true&cache_seconds=1" height="165" />
+  <a href="https://github.com/3laa-Elda7">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
+
 ---
 
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://github.com/3laa-Elda7">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github" />
-  </a>
   <a href="https://www.linkedin.com/in/alaa-eldah-bb2599247/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/3laa-Elda7">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
