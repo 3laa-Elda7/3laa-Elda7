@@ -1,92 +1,146 @@
-# 👋 Hi, I'm Alaa Eldah
+<!-- ===================== HERO ===================== -->
 
-### Flutter Developer | Mobile Application Development
+<h1 align="center">Hey, I'm Alaa Eldah 👋</h1>
 
-I build cross-platform applications with Flutter, focusing on creating clean user interfaces, practical features, and reliable application experiences.
+<h3 align="center">Flutter Developer | Mobile & Cross-Platform Applications</h3>
 
-I'm continuously improving my software engineering skills through hands-on projects and real-world development challenges.
+<p align="center">
+  Building ideas into functional applications.<br/>
+  Learning, experimenting, and improving with every project.
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/3laa-Elda7">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/alaa-eldah-bb2599247/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-## 📌 Developer Dashboard
-
-| Area | Details |
-|---|---|
-| **Primary Focus** | Flutter & Dart |
-| **Backend** | Firebase & REST APIs |
-| **App Development** | Cross-platform Mobile Applications |
-| **Currently Building** | Flutter applications and API integrations |
-| **Learning** | Software Architecture, State Management & Clean Code |
-| **Open To** | Flutter Internships & Collaboration |
-
----
-
-## 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,androidstudio" />
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-Flutter%20Development-F97316?style=flat-square" />
+  <img src="https://img.shields.io/badge/BASED%20ON-Projects%20%26%20Learning-222222?style=flat-square" />
 </p>
 
 ---
 
+<!-- ===================== ABOUT ===================== -->
+
+## 🧑‍💻 About Me
+
+I'm an aspiring Software Engineer passionate about **Flutter and application development**.
+
+I enjoy building practical applications, exploring how software works behind the scenes, and turning ideas into real products.
+
+- 📱 Focused on Flutter and Dart.
+- 🔥 Working with Firebase and REST APIs.
+- 🧩 Interested in software architecture and state management.
+- 🚀 Improving my skills through hands-on projects.
+- 🤝 Open to Flutter internships and collaboration opportunities.
+
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+## ⚡ Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,androidstudio&perline=7" />
+</p>
+
+<p align="center">
+  <sub>Technologies I use and explore while building applications.</sub>
+</p>
+
+---
+
+<!-- ===================== PROJECTS ===================== -->
+
 ## 🚀 Featured Projects
 
-### 🛍️ Gomma — E-commerce Platform
+### 🛍️ Gomma — E-commerce Ecosystem
 
-A fashion e-commerce ecosystem built with Flutter and Firebase, consisting of a customer-facing online store and a separate admin dashboard.
+<p align="center">
+  <img src="assets/projects/gomma-web.png" width="100%" alt="Gomma Web Store Preview" />
+</p>
 
-**Main Components:**
-- **Gomma Web:** Customer-facing e-commerce platform.
-- **Gomma Admin:** Product, order, customer, and store management dashboard.
+**A fashion e-commerce platform** built with Flutter and Firebase, designed to provide an online shopping experience with a separate management system.
 
-**Technologies:** Flutter · Firebase · Cloudinary
+| Gomma Web | Gomma Admin |
+|:---:|:---:|
+| Customer-facing storefront | Store management dashboard |
+| Product browsing and shopping | Products and orders management |
+| Shopping cart and wishlist | Categories, customers and banners |
+
+**Built with:** Flutter · Firebase · Cloudinary
+
+<p align="center">
+  <img src="assets/projects/gomma-admin.png" width="100%" alt="Gomma Admin Dashboard Preview" />
+</p>
 
 ---
 
 ### 🍳 My Recipe — Recipe Discovery App
 
-A Flutter application that helps users discover recipes, explore categories, search for meals, and save their favourite recipes.
+<p align="center">
+  <img src="assets/projects/my-recipe.png" width="100%" alt="My Recipe Application Preview" />
+</p>
 
-**Key Features:**
-- Recipe search and category filtering.
-- API integration with TheMealDB.
+A Flutter application that helps users discover recipes, explore food categories, search for meals, and save their favourites.
+
+**Highlights:**
+- Recipe discovery through TheMealDB API.
+- Search and category filtering.
 - Favourite recipes.
-- Recommended recipes.
+- Random recommended recipes.
 - Recipe details and ingredient checklists.
 
-**Technologies:** Flutter · Dart · REST API · TheMealDB
+**Built with:** Flutter · Dart · REST API · TheMealDB
 
 ---
 
-## 🎯 Current Focus
+<!-- ===================== CURRENT FOCUS ===================== -->
 
-- Improving Flutter development skills.
-- Building applications with real backend integrations.
-- Understanding application architecture and state management.
-- Writing cleaner, more maintainable code.
-- Developing practical projects and expanding my portfolio.
+## 🎯 Currently Exploring
+
+- Clean and maintainable Flutter architecture.
+- State management and application structure.
+- REST API integration and backend communication.
+- Better UI/UX and responsive application design.
+- Writing readable and reusable code.
 
 ---
 
-## 📊 GitHub Activity
+<!-- ===================== GITHUB ===================== -->
 
-Explore my public repositories and development activity through my GitHub profile.
+## 📈 GitHub
 
-<p align="left">
-  <a href="https://github.com/3laa-Elda7">
-    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+<p align="center">
+  <a href="https://github.com/3laa-Elda7?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-F97316?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+</p>
+
+<p align="center">
+  <i>Every project is another step forward.</i>
 </p>
 
 ---
 
-## 🤝 Connect With Me
+<!-- ===================== CONTACT ===================== -->
 
-<p align="left">
+## 🤝 Let's Connect
+
+<p align="center">
   <a href="https://www.linkedin.com/in/alaa-eldah-bb2599247/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/3laa-Elda7">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting my profile! ⭐</sub>
 </p>
