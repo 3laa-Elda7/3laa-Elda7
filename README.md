@@ -61,7 +61,7 @@ I enjoy building practical applications, exploring how software works behind the
 
 ### 🛍️ Gomma — E-commerce Ecosystem
 
-[🌐 Live Demo](gomma.web.app)
+[🌐 Visit Website](gomma.web.app)
 
 **A fashion e-commerce platform** built with Flutter and Firebase, designed to provide an online shopping experience with a separate management system.
 
