@@ -61,9 +61,7 @@ I enjoy building practical applications, exploring how software works behind the
 
 ### 🛍️ Gomma — E-commerce Ecosystem
 
-<p align="center">
-  <img src="assets/projects/gomma-web.png" width="100%" alt="Gomma Web Store Preview" />
-</p>
+[🌐 Live Demo](gomma.web.app)
 
 **A fashion e-commerce platform** built with Flutter and Firebase, designed to provide an online shopping experience with a separate management system.
 
@@ -75,17 +73,9 @@ I enjoy building practical applications, exploring how software works behind the
 
 **Built with:** Flutter · Firebase · Cloudinary
 
-<p align="center">
-  <img src="assets/projects/gomma-admin.png" width="100%" alt="Gomma Admin Dashboard Preview" />
-</p>
-
 ---
 
 ### 🍳 My Recipe — Recipe Discovery App
-
-<p align="center">
-  <img src="assets/projects/my-recipe.png" width="100%" alt="My Recipe Application Preview" />
-</p>
 
 A Flutter application that helps users discover recipes, explore food categories, search for meals, and save their favourites.
 
